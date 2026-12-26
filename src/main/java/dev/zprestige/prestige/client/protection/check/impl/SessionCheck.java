@@ -1,0 +1,21 @@
+/*
+HCU on top
+*/
+package dev.zprestige.prestige.client.protection.check.impl;
+
+import dev.zprestige.prestige.client.Prestige;
+import dev.zprestige.prestige.client.managers.ProtectionManager;
+import dev.zprestige.prestige.client.protection.auth.CheckAuth;
+import dev.zprestige.prestige.client.protection.check.Category;
+import dev.zprestige.prestige.client.protection.check.Check;
+
+public class SessionCheck extends Check {
+
+    public SessionCheck() {
+        super(Category.Session);
+    }
+
+    @Override
+    public void run() {
+    }
+}

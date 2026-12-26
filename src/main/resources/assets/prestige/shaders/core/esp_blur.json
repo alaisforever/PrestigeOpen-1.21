@@ -1,0 +1,10 @@
+{
+  "vertex": "prestige:esp_screen",
+  "fragment": "prestige:esp_blur",
+  "attributes": ["Position", "UV0"],
+  "samplers": [{"name": "MaskSampler"}],
+  "uniforms": [
+    {"name": "TexelStep", "type": "float", "count": 2, "values": [1.0, 0.0]},
+    {"name": "Radius", "type": "float", "count": 1, "values": [10.0]}
+  ]
+}

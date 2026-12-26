@@ -1,0 +1,21 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "srcalpha",
+    "dstrgb": "1-srcalpha",
+    "srcalpha": "one",
+    "dstalpha": "1-srcalpha"
+  },
+  "vertex": "prestige:esp_screen",
+  "fragment": "prestige:esp_outline",
+  "attributes": ["Position", "UV0"],
+  "samplers": [{"name": "MaskSampler"}, {"name": "GlowSampler"}],
+  "uniforms": [
+    {"name": "TexelSize", "type": "float", "count": 2, "values": [1.0, 1.0]},
+    {"name": "OutlineWidth", "type": "float", "count": 1, "values": [2.0]},
+    {"name": "GlowStrength", "type": "float", "count": 1, "values": [1.5]},
+    {"name": "FillAlpha", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "CoreBoost", "type": "float", "count": 1, "values": [1.0]},
+    {"name": "OutlineColor", "type": "float", "count": 4, "values": [1.0, 1.0, 1.0, 1.0]}
+  ]
+}
